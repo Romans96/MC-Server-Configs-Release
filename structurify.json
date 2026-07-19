@@ -1,0 +1,253 @@
+{
+  "config_version": "2.0.25",
+  "config_datetime": "2026-05-27_18-56-16",
+  "general": {
+    "disable_all_structures": false,
+    "prevent_structure_overlap": false,
+    "enable_global_spacing_and_separation_modifier": false,
+    "global_spacing_and_separation_modifier": 1.0
+  },
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "born_in_chaos_v1:observation_tower_plains",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [
+    {
+      "spacing": 120,
+      "separation": 40,
+      "name": "born_in_chaos_v1:dark_tower_forest",
+      "is_disabled": false,
+      "salt": 158416380,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "born_in_chaos_v1:dark_tower_forest": 1
+      }
+    },
+    {
+      "spacing": 120,
+      "separation": 40,
+      "name": "born_in_chaos_v1:dark_tower_plain",
+      "is_disabled": false,
+      "salt": 878827685,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "born_in_chaos_v1:dark_tower_plain": 1
+      }
+    },
+    {
+      "spacing": 120,
+      "separation": 40,
+      "name": "born_in_chaos_v1:dark_tower_taiga",
+      "is_disabled": false,
+      "salt": 593635684,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "born_in_chaos_v1:dark_tower_taiga": 1
+      }
+    },
+    {
+      "spacing": 120,
+      "separation": 40,
+      "name": "born_in_chaos_v1:observation_tower_forest",
+      "is_disabled": false,
+      "salt": 1528432837,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "born_in_chaos_v1:observation_tower_forest": 1
+      }
+    },
+    {
+      "spacing": 120,
+      "separation": 40,
+      "name": "born_in_chaos_v1:observation_tower_plains",
+      "is_disabled": false,
+      "salt": 1237288945,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "born_in_chaos_v1:observation_tower_plains": 1
+      }
+    },
+    {
+      "spacing": 60,
+      "separation": 10,
+      "name": "create_ltab:birch_structures",
+      "is_disabled": false,
+      "salt": 77929767,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "create_ltab:birch_structures": 1
+      }
+    },
+    {
+      "spacing": 60,
+      "separation": 10,
+      "name": "create_ltab:cherry_house",
+      "is_disabled": false,
+      "salt": 2077731838,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "create_ltab:cherry_house": 1
+      }
+    },
+    {
+      "spacing": 60,
+      "separation": 10,
+      "name": "create_ltab:dark_forest_house",
+      "is_disabled": false,
+      "salt": 2077731838,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "create_ltab:dark_forest_house": 1
+      }
+    },
+    {
+      "spacing": 60,
+      "separation": 10,
+      "name": "create_ltab:desert_structures",
+      "is_disabled": false,
+      "salt": 678637580,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "create_ltab:sand_house": 5,
+        "create_ltab:dungeon_desert": 1
+      }
+    },
+    {
+      "spacing": 60,
+      "separation": 10,
+      "name": "create_ltab:mangrove_structures",
+      "is_disabled": false,
+      "salt": 77928767,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "create_ltab:mangrove_structures": 1
+      }
+    },
+    {
+      "spacing": 30,
+      "separation": 5,
+      "name": "create_ltab:nether_roof_house",
+      "is_disabled": false,
+      "salt": 646292523,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "create_ltab:nether_roof_house": 1
+      }
+    },
+    {
+      "spacing": 60,
+      "separation": 10,
+      "name": "create_ltab:spruce_structures",
+      "is_disabled": false,
+      "salt": 920751271,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "create_ltab:spruce_structures": 1
+      }
+    },
+    {
+      "spacing": 30,
+      "separation": 12,
+      "name": "deep_aether:brass_dungeon",
+      "is_disabled": false,
+      "salt": 4325807,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "deep_aether:brass_dungeon": 1
+      }
+    },
+    {
+      "spacing": 75,
+      "separation": 65,
+      "name": "dungeons_arise:major_structures",
+      "is_disabled": false,
+      "salt": 88371663,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "dungeons_arise:keep_kayra": 1,
+        "dungeons_arise:mushroom_village": 1,
+        "dungeons_arise:aviary": 1,
+        "dungeons_arise:typhon": 1,
+        "dungeons_arise:undead_pirate_ship": 1,
+        "dungeons_arise:mining_complex": 1,
+        "dungeons_arise:coliseum": 1,
+        "dungeons_arise:monastery": 1,
+        "dungeons_arise:heavenly_challenger": 1,
+        "dungeons_arise:mushroom_house": 2,
+        "dungeons_arise:bandit_towers": 1,
+        "dungeons_arise:ceryneian_hind": 1,
+        "dungeons_arise:illager_windmill": 1,
+        "dungeons_arise:illager_corsair": 2,
+        "dungeons_arise:kisegi_sanctuary": 1,
+        "dungeons_arise:illager_galley": 2,
+        "dungeons_arise:foundry": 1,
+        "dungeons_arise:heavenly_conqueror": 1,
+        "dungeons_arise:merchant_campsite": 3,
+        "dungeons_arise:mechanical_nest": 1,
+        "dungeons_arise:infested_temple": 1,
+        "dungeons_arise:heavenly_rider": 1,
+        "dungeons_arise:illager_campsite": 3,
+        "dungeons_arise:illager_fort": 1,
+        "dungeons_arise:mushroom_mines": 1,
+        "dungeons_arise:plague_asylum": 1,
+        "dungeons_arise:bandit_village": 1,
+        "dungeons_arise:greenwood_pub": 2,
+        "dungeons_arise:scorched_mines": 1,
+        "dungeons_arise:small_blimp": 3,
+        "dungeons_arise:thornborn_towers": 1,
+        "dungeons_arise:shiraz_palace": 1
+      }
+    },
+    {
+      "spacing": 60,
+      "separation": 40,
+      "name": "dungeons_arise:minor_structures",
+      "is_disabled": false,
+      "salt": 342415935,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "dungeons_arise:bathhouse": 1,
+        "dungeons_arise:lighthouse": 1,
+        "dungeons_arise:fishing_hut": 1,
+        "dungeons_arise:wishing_well": 1,
+        "dungeons_arise:jungle_tree_house": 1,
+        "dungeons_arise:abandoned_temple": 1
+      }
+    },
+    {
+      "spacing": 150,
+      "separation": 100,
+      "name": "dungeons_arise_seven_seas:minor_structures",
+      "is_disabled": false,
+      "salt": 98123789,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "dungeons_arise_seven_seas:pirate_junk": 1,
+        "dungeons_arise_seven_seas:corsair_corvette": 1,
+        "dungeons_arise_seven_seas:victory_frigate": 1,
+        "dungeons_arise_seven_seas:unicorn_galleon": 1,
+        "dungeons_arise_seven_seas:small_yacht": 1
+      }
+    }
+  ],
+  "structure_template_pools": []
+}
